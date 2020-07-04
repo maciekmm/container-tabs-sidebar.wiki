@@ -1,4 +1,4 @@
-## Show tab number instead of the favicon.
+## Show tab number instead of a favicon.
 
 ```css
 .container {
