@@ -17,3 +17,12 @@
     display: none;
 }
 ```
+
+## Invert tab order 
+
+```css
+.container-tabs {
+    display: flex;
+    flex-direction: column-reverse;
+}
+```
