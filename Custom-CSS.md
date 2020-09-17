@@ -26,3 +26,19 @@
     flex-direction: column-reverse;
 }
 ```
+
+## Move close button on top of the favicon
+
+Handy for macOS users where scrollbar overlaps with the close button.
+
+```css
+.container-tab-close, .container-tab-close:hover {
+   position: absolute;
+   background: #333;
+   border-radius: 20px;
+   padding: 2px;
+   left: 2px;
+   top: 50%;
+   transform: translateY(-50%);
+}
+```
